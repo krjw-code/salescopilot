@@ -1,0 +1,16 @@
+{
+  "IsEncrypted": false,
+  "Values": {
+    "AzureWebJobsStorage": "",
+    "FUNCTIONS_WORKER_RUNTIME": "python",
+    "AzureWebJobsFeatureFlags": "EnableWorkerIndexing",
+    "AZURE_OPENAI_KEY": "your-azure-openai-key",
+    "AZURE_OPENAI_ENDPOINT": "https://your-openai.openai.azure.com/",
+    "SNOWFLAKE_ACCOUNT": "your-snowflake-account",
+    "SNOWFLAKE_USER": "your-username",
+    "SNOWFLAKE_PASSWORD": "your-password",
+    "SNOWFLAKE_WAREHOUSE": "COMPUTE_WH",
+    "SNOWFLAKE_DATABASE": "SALESDB",
+    "SNOWFLAKE_SCHEMA": "PUBLIC"
+  }
+}
